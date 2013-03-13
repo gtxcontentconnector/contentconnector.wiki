@@ -1,3 +1,4 @@
+
 # PhraseBolder
 
 - Does only work if the searched term occurs in the first 50 x 1024 characters of the document.
