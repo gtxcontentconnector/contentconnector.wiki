@@ -22,10 +22,10 @@ Find important information on this topic here:
  * for Flat Tables - use SQL
 	
 How to use Gentics Content Connector?
-[http://code.google.com/p/gtxcontentconnector/wiki/Usage Usage of CCR]
+[[Usage]]
 
 How to use Gentics Search?
-[http://code.google.com/p/gtxcontentconnector/wiki/HowtoUseSearchIndexer Usage of Search and Indexer]
+[[Search]]
 
  * 10002 … folders
  * 10007 … pages (html, php, jsp, css, js, xml, text, …)
