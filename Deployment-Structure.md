@@ -2,12 +2,13 @@
 
 ## Webapp
 
-  {{{<tomcathome>/webapps/<CCWebapp>/}}}<br/>
-  {{{<tomcathome>/webapps/<CCWebapp.war>}}}
+  <tomcathome>/webapps/<CCWebapp>/
+  <tomcathome>/webapps/<CCWebapp.war>
 
 **CCWebapp**
 
-{{{/WEB-INF/web.xml}}}
+  /WEB-INF/web.xml
+
   contains the config for search- and indexerservlet
 
   indexerconfig example
@@ -39,17 +40,17 @@
       <url-pattern>/search/*</url-pattern>
     </servlet-mapping>
 
-{{{/WEB-INF/lib/}}}
+  /WEB-INF/lib/
+
   contains Lucene Libs, Transformator Libs and CC Libs
 
 ## Config
 
-  {{{<tomcathome>/conf/gentics/rest/}}}
+  <tomcathome>/conf/gentics/rest/
     indexer.properties, analyzer.properties and search.properties
 
-  {{{<tomcathome>/conf/gentics/nodelog.properties}}}
-
-  {{{<tomcathome>/conf/gentics/cache.ccf}}}
+  <tomcathome>/conf/gentics/nodelog.properties
+  <tomcathome>/conf/gentics/cache.ccf
 
 ## Indexer Files
 
