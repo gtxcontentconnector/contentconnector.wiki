@@ -25,7 +25,7 @@ In the indexer-configuration you have to configure from where the synonyms are l
     ## name of the synonym field in resultSet of the RequestProcessor
     index.DEFAULT.extensions.SYN.synonymColumnName=Synonym
     ## Class and Path of the indexLocation where the Synonym Index will be stored
-        index.DEFAULT.extensions.SYN.synonymlocation.indexLocationClass=com.gentics.cr.lucene.indexer.index.LuceneSingleIndexLocation
+    index.DEFAULT.extensions.SYN.synonymlocation.indexLocationClass=com.gentics.cr.lucene.indexer.index.LuceneSingleIndexLocation
     index.DEFAULT.extensions.SYN.synonymlocation.indexLocations.0.path=${com.gentics.portalnode.confpath}/index/sym
 
 
