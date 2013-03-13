@@ -3,6 +3,7 @@ This article describes how you can set up your search engine to search in multip
 # Configuration
 
 The following configuration would search in 3 index directories.
+
     #ContentRepository specific config
     #RequestProcessor1 gets the elements from LuceneIndex
     rp.1.rpClass=com.gentics.cr.lucene.search.LuceneRequestProcessor
@@ -33,7 +34,7 @@ The following configuration would search in 3 index directories.
     rp.1.highlighter.1.highlightprefix=<b>
     rp.1.highlighter.1.highlightpostfix=</b>
     rp.1.highlighter.1.fragmentseperator=...
-
+    
 # Notes
 
 The LuceneMultiIndexLocation is not able to write to the index. 
