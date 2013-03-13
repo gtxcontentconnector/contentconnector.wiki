@@ -47,6 +47,7 @@ We only change the filter to allow all subdomains of gentics.com and leave every
 Now we have to defind the crawlers identity that will be sent to the server as user agent.
 
 Open the file /conf/nutch-site.xml and insert something like the following:
+
     <?xml version="1.0"?>
     <?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
     
