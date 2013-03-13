@@ -16,7 +16,7 @@ Easy and fast.
 - [[Features]]
 - [Download current build of the sample webapp](http://archiva.gentics.com:8081/archiva/browse/com.gentics/contentconnector-servlet-sample/)
 - [[System Requirements]]
-- [[Maven Projects|Use Gentics Content Connector as maven dependency]]
+- [[Maven Projects]]
 - [[Configuration]]
 - [[Caching]]
 - [[Deployment Structure]]
@@ -25,48 +25,47 @@ Easy and fast.
 
 ## Examples for Gentics Content Connector
 
-- [Usage of Gentics Content Connector](http://code.google.com/p/gtxcontentconnector/wiki/Usage)
-- [How to use with jQuery](http://code.google.com/p/gtxcontentconnector/wiki/HowTo_JQuery)
-- [TwitterSearch Java](http://code.google.com/p/gtxcontentconnector/wiki/TwitterSearch)
+- [[Usage of Gentics Content Connector |Usage]]
+- [[How To use it with jQuery |How To_J Query]]
+- [[Twitter Search]]
 
 
 ## Gentics Search
 
-- [How to use Search and Indexer](http://code.google.com/p/gtxcontentconnector/wiki/HowtoUseSearchIndexer)
-- [Gentics Search](http://code.google.com/p/gtxcontentconnector/wiki/Search)
-- [Possible Search Infrastructure](http://code.google.com/p/gtxcontentconnector/wiki/PossibleSearchInfrastructure)
-- [Highlighter](http://code.google.com/p/gtxcontentconnector/wiki/HighlighterDescription)
-- [Differential Indexing](http://code.google.com/p/gtxcontentconnector/wiki/DifferentialIndexing)
-- [Multi Index Searches](http://code.google.com/p/gtxcontentconnector/wiki/MultiIndexSearches)
-- [Stemming](http://code.google.com/p/gtxcontentconnector/wiki/Stemming)
-- [Boosting](http://code.google.com/p/gtxcontentconnector/wiki/Boosting)
-- [Index per Field Analyzer](http://code.google.com/p/gtxcontentconnector/wiki/IndexPerFieldAnalyzer)
-- [How to Nutch](http://code.google.com/p/gtxcontentconnector/wiki/HowTo_Nutch)
-- [Custom Request Processor w/ Lucene](http://code.google.com/p/gtxcontentconnector/wiki/CreateAndUseACustomRequestProcessorWithLucene)
-- [Apache Lucene Performance](http://code.google.com/p/gtxcontentconnector/wiki/LucenePerformance)
-- [Synonyms](http://code.google.com/p/gtxcontentconnector/wiki/Synonyms)
+- [[How to use Search and Indexer |HowToUseSearchIndexer]]
+- [[Search]]
+- [[Possible Search Infrastructure |PossibleSearchInfrastructure]]
+- [[Highlighter Description]]
+- [[Differential Indexing]]
+- [[Multi Index Searches]]
+- [[Stemming]]
+- [[Boosting]]
+- [[Index Per Field Analyzer]]
+- [[How to use Nutch to generate an index |How To_ Nutch]]
+- [[Create And UseA Custom Request Processor With Lucene]]
+- [[Lucene Performance]]
+- [[Synonyms]]
 
 
 ## Using Gentics Content Connector anywhere
 
 - It runs in Gentics Enterprise Portal, of course ;)
-- [Run in Liferay Portal](http://code.google.com/p/gtxcontentconnector/wiki/RunningInLiferayPortal)
-- [Run in JBoss Portal](http://code.google.com/p/gtxcontentconnector/wiki/RunningInJBossPortal)
+- [[Running In Liferay Portal]]
+- [[Running InJ Boss Portal]]
 
 
 ## Enhancing Gentics Content Connector
 
-- [Coding Conventions](http://code.google.com/p/gtxcontentconnector/wiki/CodingConventions)
-- [Want to build it on your own?](http://code.google.com/p/gtxcontentconnector/wiki/HowToSetup)
-- [Maven Projects](http://code.google.com/p/gtxcontentconnector/wiki/MavenProjects)
-- [Deployment Structure](http://code.google.com/p/gtxcontentconnector/wiki/DeploymentStructure)
-- [Refactoring](http://code.google.com/p/gtxcontentconnector/wiki/Refactoring_of_Packages_and_Classes)
+- [[Coding Conventions]]
+- [[Want to build it on your own? |How To Setup]]
+- [[Maven Projects]]
+- [[Deployment Structure]]
+- [[Refactoring_of_ Packages_and_ Classes]]
 
 
 ## Roadmap
 
-- [Project Statistics](http://code.google.com/p/gtxcontentconnector/wiki/Statistics)
-- [Changelogs](http://code.google.com/p/gtxcontentconnector/w/list?can=1&q=&sort=pagename&colspec=PageName%20Summary%20Changed%20ChangedBy)
-- [Download versions](http://code.google.com/p/gtxcontentconnector/wiki/DownloadVersions)
-- [Plan for Version 2](http://code.google.com/p/gtxcontentconnector/wiki/ContentConnector_2_Plan)
-- [Contributers](http://code.google.com/p/gtxcontentconnector/wiki/Contributers)
+- [[Statistics]]
+- [[Download Versions]]
+- [[Content Connector_2_ Plan]]
+- [[Contributers]]
