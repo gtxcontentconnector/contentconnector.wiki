@@ -85,8 +85,5 @@ After the server has started you should be able to access your example via [## T
 
 Edit this code and play around. Try to add additional attributes to the json-url (e.g. ...&attributes=content&attributes=updatetimestamp) and make the output more beautiful ;)
 
-Visit 1982ea25e18d9f6011eda26bdfd0a620 for more information.
 
-## You want more?
 
-View [http://code.google.com/p/gtxcontentconnector/source/browse/#svn%2Fbranches%2Farchive%2Ftrunk_20.04.2010%2FExamples%2FExamples More examples](http://localhost:42881/Example].)
