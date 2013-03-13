@@ -4,7 +4,7 @@
 
 [http://www.supnig.com Supnig Blog](http://www.gentics.com/Portal.Node/resources/templates/parts/authors/DSC_6699.jpg])
 
-[## Andreas Perhab
+## Andreas Perhab
 
 Senior Developer of BRZ, former Gentics Developer, Enterprise Portal and Apache Lucene expert
 
