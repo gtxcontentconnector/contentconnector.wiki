@@ -1,0 +1,5 @@
+# This Page describes the major changes from Version 1.1.3 to 1.2.0
+
+# Description
+
+release 1.2.0 was accidently generated and is equal to Version 1.1.3. Therefore please see [Changelog for Version 1.1.3](Changelog_113)
