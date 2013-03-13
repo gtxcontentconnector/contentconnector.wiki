@@ -12,16 +12,15 @@ Easy and fast.
 
 ## How to start?
 
-- [Gentics Content Connector Quick Start](http://code.google.com/p/gtxcontentconnector/wiki/GenticsContentConnector_QuickStart)
-- [Features of Gentics Content Connector](http://code.google.com/p/gtxcontentconnector/wiki/Features)
+- [[ContentConnectorQuickStart]]
+- [[Features]]
 - [Download current build of the sample webapp](http://archiva.gentics.com:8081/archiva/browse/com.gentics/contentconnector-servlet-sample/)
-- [System Requirements](http://code.google.com/p/gtxcontentconnector/wiki/SystemRequirements)
+- [[System Requirements]]
 - [[Maven Projects|Use Gentics Content Connector as maven dependency]]
 - [[Configuration]]
 - [[Caching]]
-- [Deployment Structure](http://code.google.com/p/gtxcontentconnector/wiki/DeploymentStructure)
+- [[Deployment Structure]]
 - [[Licenses]]
-- [Wiki Contents](http://code.google.com/p/gtxcontentconnector/w/list)
 
 
 ## Examples for Gentics Content Connector
