@@ -6,7 +6,7 @@ The next few lines describe how to set up a search infrastructure with an index 
 
 The infrastructure of a search application can be divided in two important parts: the indexer and the searcher.
 
-[## The Indexer
+## The Indexer
 
 The indexer periodically scans the defined content and builds up an index to speed up searches. The content has to be converted to text before it can be indexed. This means that one has to extract text from files like PDF, DOC, DOCX and so on, before the content of the files is being passed to the indexer.
 
