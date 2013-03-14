@@ -68,3 +68,9 @@ Clear the cache for one item:
 Clear the complete cache for the datasource
 
 `/servlet-sample/clearcache?all=true`
+
+# Using Gentics Content Connector in Gentics Portal.Node
+If you are using the Gentics Content Connector in Gentics Portal.Node you probably also want to use the Caches provided by the portal. Otherwise the JCS Admin will not show the statistics properly.
+
+To tell the Gentics Conntent Connector to use the caches provided by the portal, simply put the following line at the top of your cache.ccf file.
+`com.gentics.cr.useportalcaches=true`
