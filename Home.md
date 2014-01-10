@@ -14,7 +14,7 @@ Easy and fast.
 
 - [[ContentConnectorQuickStart]]
 - [[Features]]
-- [Download current build of the sample webapp](http://archiva.gentics.com:8081/archiva/browse/com.gentics/contentconnector-servlet-sample/)
+- [Download current build of the sample webapp](https://maven.gentics.com/maven2/com/gentics/contentconnector-servlet-sample/)
 - [[System Requirements]]
 - [[Maven Projects]]
 - [[Configuration]]
