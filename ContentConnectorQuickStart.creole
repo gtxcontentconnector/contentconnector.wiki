@@ -1,8 +1,8 @@
 = Gentics Content Connector and Gentics Search (based on Apache Lucene) =
 
 == Installation and Setup ==
-Download the [http://archiva.gentics.com:8081/archiva/browse/com.gentics/contentconnector-servlet-sample Sample Webapp] and the 
-[http://archiva.gentics.com:8081/archiva/browse/com.gentics/contentconnector-config-sample/ Sample Configuration].
+Download the [https://maven.gentics.com/maven2/com/gentics/contentconnector-servlet-sample/ Sample Webapp] and the 
+[https://maven.gentics.com/maven2/com/gentics/contentconnector-config-sample/ Sample Configuration].
 
 Deploy the Sample Webapp to an application server of your liking and start it with the -Dcom.gentics.portalnode.confpath set to the extracted config directory of the Sample Configuration.
 
