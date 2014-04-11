@@ -8,12 +8,16 @@ TODO: describe this in more detail.
 
 # Configuraiton
 
+## in the properties of the servlet
+
 Example:
-    rp.1.ds.cache=true
-    rp.1.ds.cache.foreignlinkattributes=true
-    rp.1.ds.cache.syncchecking=true
+
+    rp.1.ds.cache=true`
+    rp.1.ds.cache.foreignlinkattributes=true`
+    rp.1.ds.cache.syncchecking=true`
 
 Explained:
+
     #With this parameter, the datasource cache can be switched on. Datasource cache will increase performance when accessing objects coming from this datasource.	DEFAULT: false
     cache=false
     
@@ -38,6 +42,12 @@ Explained:
 It is possible to deactivate the crcontent cache with setting the crcontentcache property of the RequestPocessor to false, default is true:
     #deactivate the content cache of the request processor
     rp.1.crcontentcache=false
+
+## in the cache.ccf
+
+A cache.ccf file is needed in the root of the protalnode confpath for the JCS cache to work. In this file it is possible to configure how long the elements should be stored in the cache regions and how many elements can be stored in the cache. It is also possible to configure different kind of caches (RAM and Filesystem Cache), for a detailed description of how to configure JCS please take a look at the [JCS Documentation](http://commons.apache.org/proper/commons-jcs/) at apache.org
+
+To see which different JCS cache zones are supported by the contenconnector please take a look at the cache.ccf in the sample config.
 
 # Clearing the cache
 
