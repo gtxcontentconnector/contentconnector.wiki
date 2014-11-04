@@ -23,3 +23,13 @@ To enable this language fallback search, you simple have to configure it in your
 `rp.1.collector.languagefallbackpriority=de,en`
 `rp.1.collector.languagefield=languagecode`
 `rp.1.collector.languagesetfield=languagesetid`
+
+## Content without languages 
+
+If the LanguageFallbackSortingTopDocsCollector is used to search an index, every document in the index must have set the attribute configured under the "languagesetfield"-key to allow the proper grouping of results. If you want to mix language aware content (e.g. CMS pages) with content without languages (e.g. CMS files) in one index/searcher you have to make sure that for content without language a unique languagesetid is set.
+
+The easiest way to ensure that cms files have a unique languagesetid in the index is to use the copy value transformer during indexing to copy the contentid-attribute to the languagesetid-attribute: 
+
+`index.DEFAULT.CR.FILES.transformer.8.transformerclass=com.gentics.cr.lucene.indexer.transformer.other.CopyValue`
+`index.DEFAULT.CR.FILES.transformer.8.sourceattribute=contentid`
+`index.DEFAULT.CR.FILES.transformer.8.targetattribute=languagesetid`
