@@ -40,6 +40,7 @@ Easy and fast.
 - [[Multi Index Searches]]
 - [[Stemming]]
 - [[Boosting]]
+- [[Language Fallback]]
 - [[Index Per Field Analyzer]]
 - [[How to use Nutch to generate an index |How To_ Nutch]]
 - [[Create And UseA Custom Request Processor With Lucene]]
