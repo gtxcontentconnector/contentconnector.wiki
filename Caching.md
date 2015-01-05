@@ -84,3 +84,7 @@ If you are using the Gentics Content Connector in Gentics Portal.Node you probab
 
 To tell the Gentics Conntent Connector to use the caches provided by the portal, simply put the following line at the top of your cache.ccf file.
 `com.gentics.cr.useportalcaches=true`
+
+# Using Gentics Content Connectior in Gentics Portal.Node PHP
+It is important to disable the content caches for the contentconnector since this prevents binary files from being refreshed for a long time.
+Be sure to include `rp.1.crcontentcache=false` in your configuration!
