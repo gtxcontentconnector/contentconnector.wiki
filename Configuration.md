@@ -41,6 +41,34 @@ It is also possible to connect to a database.
     rp.1.ds.columns=TABLECOLUMNS
     rp.1.ds.idcolumn=TABLEID / PRIMARY
 
+In some situations you have more than one database (e.g. for reliability) it is possible to define multiple DB-handles for one datasource. If one handle is not available it will be removed temporarily from DB-pool
+
+    #RequestProcessor gets the elements from Contentrepository
+    rp.1.rpClass=com.gentics.cr.CRRequestProcessor
+    rp.1.dblazyinit=false
+
+    #Multiple-Datasource-Handles
+    #handle with name id1
+    datasourcehandles.id1.type=jdbc
+    datasourcehandles.id1.driverClass=com.mysql.jdbc.Driver
+    datasourcehandles.id1.url=jdbc:mysql://localhost:3306/lucene_datasource?user=node
+
+    #handle with name id2
+    datasourcehandles.id2.type=jdbc
+    datasourcehandles.id2.driverClass=com.mysql.jdbc.Driver
+    datasourcehandles.id2.url=jdbc:mysql://localhost:3307/lucene_datasource?user=node
+
+    #define datasource 'lucene'
+    datasources.lucene.cache=true
+    datasources.lucene.cache.foreignlinkattributes=true
+    datasources.lucene.cache.syncchecking=true
+    #use db-handle 'id1' and 'id2' for 'lucene' datasource
+    datasources.lucene.handles=id1,id2
+
+    #Let RequestProcessor use datasource 'lucene'
+    rp.1.datasource=lucene
+
+
 ## Example Files
 
 Download the latest [Sample Configuration](http://archiva.gentics.com:8081/archiva/browse/com.gentics/contentconnector-config-sample/) here and extract the ZIP file to a folder of your liking. Then link the com.gentics.portalnode.confpath to the "config" folder that is contained in the ZIP as described in **Configuration Folder**.
