@@ -41,7 +41,7 @@ It is also possible to connect to a database.
     rp.1.ds.columns=TABLECOLUMNS
     rp.1.ds.idcolumn=TABLEID / PRIMARY
 
-In some situations you have more than one database (e.g. for reliability) it is possible to define multiple DB-handles for one datasource. If one handle is not available it will be removed temporarily from DB-pool
+In some situations you have more than one database (e.g. for reliability) So it is possible to define multiple DB-handles for one datasource. If one handle is not available it will be removed temporarily from DB-pool
 
     #RequestProcessor gets the elements from Contentrepository
     rp.1.rpClass=com.gentics.cr.CRRequestProcessor
