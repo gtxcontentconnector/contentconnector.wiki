@@ -13,6 +13,7 @@ Easy and fast.
 - [[Features]]
 - [Download current build of the sample webapp](https://maven.gentics.com/maven2/com/gentics/contentconnector-servlet-sample/)
 - [[System Requirements]]
+- [[Changelog]]
 - [[Maven Projects]]
 - [[Configuration]]
 - [[Caching]]
@@ -54,7 +55,6 @@ Easy and fast.
 
 ## Enhancing Gentics Content Connector
 
-- [[Coding Conventions]]
 - [[Want to build it on your own? |How To Setup]]
 - [[Maven Projects]]
 - [[Deployment Structure]]
@@ -65,5 +65,4 @@ Easy and fast.
 
 - [[Statistics]]
 - [[Download Versions]]
-- [[Content Connector_2_ Plan]]
 - [[Contributers]]
