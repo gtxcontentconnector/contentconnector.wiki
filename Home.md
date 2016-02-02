@@ -1,8 +1,5 @@
 Welcome to the contentconnector wiki!
 
-# Important Information
-We recently moved this project from Google Code to Github. Old branches are still available in the Google Code SVN and on the [Google Code Page](https://code.google.com/p/gtxcontentconnector/).
-
 # Gentics Content Connector
 
 A web app to request content objects from the Gentics Content Repository and query indexed content objects from Gentics Content Repository via Apache Lucene.
