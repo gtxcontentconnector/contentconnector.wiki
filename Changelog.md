@@ -1,3 +1,5 @@
+The new changelog: http://www.gentics.com/Content.Connector/changelog/
+
 # Version 1.9.0 to 1.10.0
 
 ## Features
