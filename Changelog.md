@@ -1,1 +1,1 @@
-The new changelog: http://www.gentics.com/Content.Connector/changelog/
+The changelog was moved to http://www.gentics.com/Content.Connector/changelog/
