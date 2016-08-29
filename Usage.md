@@ -70,7 +70,7 @@ To get a list of content objects back, getObjects() (function of requestprocesso
 
 They can be loaded with a renderer --> see renderer. This function is in simplecontainer.
 
-## Requesting content =
+## Requesting content
 
 To request content, the function getContent() of the request processor is called. This function is in binary container.
 
