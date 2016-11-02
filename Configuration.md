@@ -84,3 +84,7 @@ The **index** directory will contain the index, once the indexer did its job.
 The **cache.ccf** file can be used to configure the JCS cache. Have a look at [the JCS homepage](http://commons.apache.org/jcs/) for further information.
 
 The **nodelog.properties** file contains the configuration for Log4J.
+
+## Encoding
+If you run the contentconnector in Apache Tomcat it is recommended to set the **URIEncoding** to **UTF-8** in the Connector.
+Just add `URIEncoding="UTF-8"` to the connector config in Tomcats `server.xml` File
