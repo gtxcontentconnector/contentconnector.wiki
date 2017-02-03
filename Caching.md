@@ -95,8 +95,6 @@ The cache region is <code>gentics-cr-navigation</code>
 	jcs.region.gentics-cr-navigation.cacheattributes.MaxObjects=1000
 	## cache time for navigation objects
 	jcs.region.gentics-cr-navigation.elementattributes.MaxLifeSeconds=3600
-	
-**New since 1.0.7:**
 
 By default the NavigationCache now polls the requested Navigation Object in the background by generating a 
 [ScheduledThreadPoolExecutor](http://docs.oracle.com/javase/6/docs/api/java/util/concurrent/ScheduledThreadPoolExecutor.html) 
