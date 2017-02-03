@@ -79,6 +79,41 @@ Clear the complete cache for the datasource
 
 `/servlet-sample/clearcache?all=true`
 
+
+# NavigationCache
+
+In order to be able to handle big navigation objects with good performance results there is the possibility to enable a [JCS Cache](http://commons.apache.org/proper/commons-jcs/).
+Generally the configuration of the cache works like the [Gentics Content Connector cache](https://github.com/gtxcontentconnector/contentconnector/wiki/Caching) system.
+
+The cache region is <code>gentics-cr-navigation</code>
+
+**Example cache configuration in the <code>cache.ccf</code> file. This file has to be found in the root of the [configured](../setup.html) gentics config path**:
+
+	## cache region for Gentics Portlet.Suite navigation portlets
+	jcs.region.gentics-cr-navigation=
+	## max elements in cache
+	jcs.region.gentics-cr-navigation.cacheattributes.MaxObjects=1000
+	## cache time for navigation objects
+	jcs.region.gentics-cr-navigation.elementattributes.MaxLifeSeconds=3600
+	
+**New since 1.0.7:**
+
+By default the NavigationCache now polls the requested Navigation Object in the background by generating a 
+[ScheduledThreadPoolExecutor](http://docs.oracle.com/javase/6/docs/api/java/util/concurrent/ScheduledThreadPoolExecutor.html) 
+instance that frequently updates the cache objects before the they are marked as invalid. After one initial request for 
+a navigation object there will be no more blocking cache fetching operations.
+
+For that cache there is a new configuration file that has to be located in the default setup path under <code>{com.gentics.portalnode.confpath}/rest/navigationcache.properties</code>:
+
+	# specifies the amount of available threads in threadpool for the background navigation fetch jobs
+	threads=2
+	# specifies the period in seconds before the maxLifeSeconds cache invalidates and the 
+	# background navigation job should refetch the navigation object:
+	# maxLifeSeconds - secondsbeforecache = scheduletime
+	# maxLifeSeconds of the JCS Cache region "gentics-portletsuite-navigation"
+	# scheduleTime will be given to the thread pool executor as delay time
+	secondsbeforecache=20
+
 # Using Gentics Content Connector in Gentics Portal.Node
 If you are using the Gentics Content Connector in Gentics Portal.Node you probably also want to use the Caches provided by the portal. Otherwise the JCS Admin will not show the statistics properly.
 
