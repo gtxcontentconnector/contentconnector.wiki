@@ -6,7 +6,7 @@ Additionally rendered contents and plinks are cached in the crcontent cache.
 TODO: describe this in more detail.
 
 
-# Configuraiton
+# Configuration
 
 ## in the properties of the servlet
 
@@ -82,35 +82,42 @@ Clear the complete cache for the datasource
 
 # NavigationCache
 
-In order to be able to handle big navigation objects with good performance results there is the possibility to enable a [JCS Cache](http://commons.apache.org/proper/commons-jcs/).
-Generally the configuration of the cache works like the [Gentics Content Connector cache](https://github.com/gtxcontentconnector/contentconnector/wiki/Caching) system.
+In order to enhance the performance of rendering big navigations, it is possible to use the **NavigationCacheRequestProcessor**, which acts as wrapper around any other RequestProcessor implementation and adds caching of navigation responses.
 
-The cache region is <code>gentics-cr-navigation</code>
+An example configuration of the NavigationCacheRequestProcessor might look like this:
 
-**Example cache configuration in the <code>cache.ccf</code> file. This file has to be found in the root of the [configured](../setup.html) gentics config path**:
+    # Navigation Cache Request Processor wraps the requestprocessor rp.1.rp.1 with a navigation cache
+    rp.1.rpClass=com.gentics.cr.cache.NavigationCacheRequestProcessor
+    # Number of threads used for refreshing cached navigations in background
+    rp.1.threads=2
+    # Number of seconds, the cached navigations shall be refreshed before the cache would invalidate
+    rp.1.secondsbeforecache=30
 
-	## cache region for Gentics Portlet.Suite navigation portlets
+    #wrapped RequestProcessor1 gets the elements from Contentrepository
+    rp.1.rp.1.rpClass=com.gentics.cr.CRRequestProcessor
+    #Datasource
+    rp.1.rp.1.ds-handle.type=jdbc
+    rp.1.rp.1.ds-handle.driverClass=com.mysql.jdbc.Driver
+    rp.1.rp.1.ds-handle.url=jdbc:mysql://localhost:3306/lucene_datasource?user=node
+    rp.1.rp.1.ds.cache=true
+    rp.1.rp.1.ds.cache.foreignlinkattributes=true
+    rp.1.rp.1.ds.cache.syncchecking=true
+
+Internally, the NavigationRequestProcessor uses [JCS Cache](http://commons.apache.org/proper/commons-jcs/) with the cache region <code>gentics-cr-navigation</code>.
+
+**Example cache configuration in the <code>cache.ccf</code> file. This file has to be located in the root of the [configured](../setup.html) gentics config path**:
+
+	## cache region for the Navigation Cache
 	jcs.region.gentics-cr-navigation=
 	## max elements in cache
 	jcs.region.gentics-cr-navigation.cacheattributes.MaxObjects=1000
 	## cache time for navigation objects
 	jcs.region.gentics-cr-navigation.elementattributes.MaxLifeSeconds=3600
 
-By default the NavigationCache now polls the requested Navigation Object in the background by generating a 
+The NavigationCache now polls the requested Navigation Object in the background by generating a 
 [ScheduledThreadPoolExecutor](http://docs.oracle.com/javase/6/docs/api/java/util/concurrent/ScheduledThreadPoolExecutor.html) 
 instance that frequently updates the cache objects before the they are marked as invalid. After one initial request for 
 a navigation object there will be no more blocking cache fetching operations.
-
-For that cache there is a new configuration file that has to be located in the default setup path under <code>{com.gentics.portalnode.confpath}/rest/navigationcache.properties</code>:
-
-	# specifies the amount of available threads in threadpool for the background navigation fetch jobs
-	threads=2
-	# specifies the period in seconds before the maxLifeSeconds cache invalidates and the 
-	# background navigation job should refetch the navigation object:
-	# maxLifeSeconds - secondsbeforecache = scheduletime
-	# maxLifeSeconds of the JCS Cache region "gentics-portletsuite-navigation"
-	# scheduleTime will be given to the thread pool executor as delay time
-	secondsbeforecache=20
 
 # Using Gentics Content Connector in Gentics Portal.Node
 If you are using the Gentics Content Connector in Gentics Portal.Node you probably also want to use the Caches provided by the portal. Otherwise the JCS Admin will not show the statistics properly.
