@@ -27,6 +27,7 @@ This is the list of maven artifacts in the Gentics Content Connector project. He
 - contentconnector-language
 - contentconnector-lucene: artifact with all lucene specific parts. can be used for indexing and/or searching a lucene index in the same way you use the other request processors.
 - contentconnector-lucene-autocomplete
+- contentconnector-navcache
 - contentconnector-poi-transformer
 - contentconnector-portlet
 - contentconnector-rss
